@@ -1,7 +1,7 @@
 To check if a keyword `w` exists in the document corresponding to a specific secure index, we use the following procedure.
 
 ## Key Setup
-Same as in [Indexing](https://github.com/keybase/search/wiki/Indexing).
+Same as in [Building the Secure Index](https://github.com/keybase/search/wiki/Indexing).
 
 ## Computing the Trapdoor
 Compute the trapdoor `(t_1, t_2, ..., t_n)` via `t_i = HMAC(w, k_i)`.
