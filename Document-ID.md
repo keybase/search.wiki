@@ -1,6 +1,7 @@
 The client would want the full pathnames as search results without the server learning about the filenames. This is achieved by Document IDs.
 
 A document ID is computed in the following manner:
+
 1. Pad the TLF-relative pathname of the file to the next power of 2 (with zeroes)
 2. Encrypt the padded pathname using `SecretBox.Seal` with a pathname key derived from the master secret and a deterministic nonce calculated from the pathname
 3. Convert the encrypted bytes into base64 URL encoding
