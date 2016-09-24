@@ -1,0 +1,3 @@
+Ideally we would want to only reindex the modified part, but with bloom filters, we can only add new keywords, but not removing old ones. So every once in a while, the file need to be reindexed. However, this could be potentially improved if we use [Cuckoo Filter](https://www.cs.cmu.edu/~dga/papers/cuckoo-conext2014.pdf).
+
+For now, editing a file is treated the same as adding a file - the file is simply reindexed and the new index is uploaded to the search server.
