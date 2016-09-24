@@ -1,4 +1,4 @@
-Since secure index is backed by a bloom filter, false positives are possible, as a slot in the bloom filter could be set to true by a different keyword.
+Since secure index is backed by a bloom filter, false positives are possible, as a slot in the bloom filter could be set to true by a different keyword. To eliminate the false positives, we download all the files possibly containing the keyword and then perform a local search.
 
 The false positive rate is given by ![equation](http://latex.codecogs.com/gif.latex?2%5E%7B-%5Cln2%5Ctimes%5Cfrac%7Bm%7D%7Bn%7D%7D) (`n`: estimated number of unique words in the TLF; `m`: the size of the bloom filter, same as `bf_size`).
 
